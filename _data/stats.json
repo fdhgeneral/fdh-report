@@ -11,10 +11,10 @@
       "avatar": "594fa2350b5a9263dd57f764c3d71ae9",
       "seasons": 3,
       "wins": 31,
-      "losses": 15,
+      "losses": 16,
       "ties": 0,
-      "pf": 6138.4,
-      "pa": 5695.08,
+      "pf": 6223.64,
+      "pa": 5871.24,
       "playoff_apps": 0,
       "championships": 1,
       "weekly_highs": [
@@ -293,10 +293,16 @@
           "league_id": "1378834732145455104",
           "score": 162.64,
           "season": "2026"
+        },
+        {
+          "week": 13,
+          "league_id": "1378834732145455104",
+          "score": 85.24,
+          "season": "2026"
         }
       ],
-      "win_streak": 6,
-      "lose_streak": 0,
+      "win_streak": 0,
+      "lose_streak": 1,
       "max_win_streak": 6,
       "max_lose_streak": 3,
       "season_records": [],
@@ -311,10 +317,10 @@
         },
         "1034270560295006208": {
           "w": 2,
-          "l": 2,
-          "pf": 513.3,
-          "pa": 514.8,
-          "meetings": 4,
+          "l": 3,
+          "pf": 598.54,
+          "pa": 690.9599999999999,
+          "meetings": 5,
           "playoff_meetings": 0
         },
         "1116252821541830656": {
@@ -391,14 +397,14 @@
         }
       },
       "division": "",
-      "win_pct": 0.6739,
+      "win_pct": 0.6596,
       "goat_raw": {
-        "win": 23.5865,
+        "win": 23.086,
         "title": 10,
         "playoff": 0.0,
         "pf": 15.0
       },
-      "goat_score": 48.59
+      "goat_score": 48.09
     },
     {
       "user_id": "887435530135252992",
@@ -408,10 +414,10 @@
       "avatar": "8eb8f8bf999945d523f2c4033f70473e",
       "seasons": 3,
       "wins": 24,
-      "losses": 20,
+      "losses": 21,
       "ties": 0,
-      "pf": 5718.76,
-      "pa": 5425.68,
+      "pf": 5855.68,
+      "pa": 5566.6,
       "playoff_apps": 0,
       "championships": 0,
       "weekly_highs": [
@@ -678,10 +684,16 @@
           "league_id": "1378834732145455104",
           "score": 116.94,
           "season": "2026"
+        },
+        {
+          "week": 13,
+          "league_id": "1378834732145455104",
+          "score": 136.92,
+          "season": "2026"
         }
       ],
       "win_streak": 0,
-      "lose_streak": 1,
+      "lose_streak": 2,
       "max_win_streak": 6,
       "max_lose_streak": 5,
       "season_records": [],
@@ -720,10 +732,10 @@
         },
         "1088314152050929664": {
           "w": 2,
-          "l": 3,
-          "pf": 688.72,
-          "pa": 662.8,
-          "meetings": 5,
+          "l": 4,
+          "pf": 825.64,
+          "pa": 803.7199999999999,
+          "meetings": 6,
           "playoff_meetings": 1
         },
         "1114330483623694336": {
@@ -784,14 +796,14 @@
         }
       },
       "division": "",
-      "win_pct": 0.5455,
+      "win_pct": 0.5333,
       "goat_raw": {
-        "win": 19.0925,
+        "win": 18.6655,
         "title": 0,
         "playoff": 0.0,
-        "pf": 13.6
+        "pf": 13.77
       },
-      "goat_score": 32.69
+      "goat_score": 32.44
     },
     {
       "user_id": "1018417144801357824",
@@ -1104,9 +1116,9 @@
         "win": 10.9375,
         "title": 0,
         "playoff": 0.0,
-        "pf": 7.12
+        "pf": 6.85
       },
-      "goat_score": 18.06
+      "goat_score": 17.79
     },
     {
       "user_id": "1032906633749307392",
@@ -1118,11 +1130,11 @@
       ],
       "avatar": "b319fdf8b7b5b0359d3c78622ba4d70c",
       "seasons": 3,
-      "wins": 23,
+      "wins": 24,
       "losses": 22,
       "ties": 0,
-      "pf": 5818.96,
-      "pa": 5887.06,
+      "pf": 5946.78,
+      "pa": 5979.24,
       "playoff_apps": 0,
       "championships": 0,
       "weekly_highs": [
@@ -1395,9 +1407,15 @@
           "league_id": "1378834732145455104",
           "score": 166.22,
           "season": "2026"
+        },
+        {
+          "week": 13,
+          "league_id": "1378834732145455104",
+          "score": 127.82,
+          "season": "2026"
         }
       ],
-      "win_streak": 2,
+      "win_streak": 3,
       "lose_streak": 0,
       "max_win_streak": 4,
       "max_lose_streak": 3,
@@ -1412,11 +1430,11 @@
           "playoff_meetings": 0
         },
         "1114330483623694336": {
-          "w": 1,
+          "w": 2,
           "l": 4,
-          "pf": 619.22,
-          "pa": 700.24,
-          "meetings": 5,
+          "pf": 747.04,
+          "pa": 792.4200000000001,
+          "meetings": 6,
           "playoff_meetings": 1
         },
         "1018417144801357824": {
@@ -1501,14 +1519,14 @@
         }
       },
       "division": "",
-      "win_pct": 0.5111,
+      "win_pct": 0.5217,
       "goat_raw": {
-        "win": 17.8885,
+        "win": 18.259500000000003,
         "title": 0,
         "playoff": 0.0,
-        "pf": 13.93
+        "pf": 14.08
       },
-      "goat_score": 31.82
+      "goat_score": 32.34
     },
     {
       "user_id": "1034270560295006208",
@@ -1517,11 +1535,11 @@
       "all_team_names": [],
       "avatar": "82aec8e811b839b8ec25d7b458afd57b",
       "seasons": 3,
-      "wins": 21,
+      "wins": 22,
       "losses": 24,
       "ties": 0,
-      "pf": 5818.02,
-      "pa": 5670.4,
+      "pf": 5994.18,
+      "pa": 5755.64,
       "playoff_apps": 0,
       "championships": 0,
       "weekly_highs": [
@@ -1794,9 +1812,15 @@
           "league_id": "1378834732145455104",
           "score": 144.1,
           "season": "2026"
+        },
+        {
+          "week": 13,
+          "league_id": "1378834732145455104",
+          "score": 176.16,
+          "season": "2026"
         }
       ],
-      "win_streak": 2,
+      "win_streak": 3,
       "lose_streak": 0,
       "max_win_streak": 4,
       "max_lose_streak": 5,
@@ -1811,11 +1835,11 @@
           "playoff_meetings": 1
         },
         "201958586610356224": {
-          "w": 2,
+          "w": 3,
           "l": 2,
-          "pf": 514.8,
-          "pa": 513.3,
-          "meetings": 4,
+          "pf": 690.9599999999999,
+          "pa": 598.54,
+          "meetings": 5,
           "playoff_meetings": 0
         },
         "887435530135252992": {
@@ -1900,14 +1924,14 @@
         }
       },
       "division": "",
-      "win_pct": 0.4667,
+      "win_pct": 0.4783,
       "goat_raw": {
-        "win": 16.3345,
+        "win": 16.7405,
         "title": 0,
         "playoff": 0.0,
-        "pf": 13.93
+        "pf": 14.23
       },
-      "goat_score": 30.26
+      "goat_score": 30.97
     },
     {
       "user_id": "1034350371830968320",
@@ -1919,11 +1943,11 @@
       ],
       "avatar": "e7af4deab0289b4f5505646424895246",
       "seasons": 3,
-      "wins": 26,
+      "wins": 27,
       "losses": 19,
       "ties": 0,
-      "pf": 5691.1,
-      "pa": 5419.16,
+      "pf": 5828.72,
+      "pa": 5505.16,
       "playoff_apps": 0,
       "championships": 0,
       "weekly_highs": [
@@ -2196,10 +2220,16 @@
           "league_id": "1378834732145455104",
           "score": 70.52,
           "season": "2026"
+        },
+        {
+          "week": 13,
+          "league_id": "1378834732145455104",
+          "score": 137.62,
+          "season": "2026"
         }
       ],
-      "win_streak": 0,
-      "lose_streak": 2,
+      "win_streak": 1,
+      "lose_streak": 0,
       "max_win_streak": 8,
       "max_lose_streak": 6,
       "season_records": [],
@@ -2261,11 +2291,11 @@
           "playoff_meetings": 1
         },
         "1116173850477277184": {
-          "w": 3,
+          "w": 4,
           "l": 1,
-          "pf": 481.06,
-          "pa": 483.48,
-          "meetings": 4,
+          "pf": 618.6800000000001,
+          "pa": 569.48,
+          "meetings": 5,
           "playoff_meetings": 1
         },
         "1088314152050929664": {
@@ -2302,14 +2332,14 @@
         }
       },
       "division": "",
-      "win_pct": 0.5778,
+      "win_pct": 0.587,
       "goat_raw": {
-        "win": 20.223,
+        "win": 20.544999999999998,
         "title": 0,
         "playoff": 0.0,
-        "pf": 13.51
+        "pf": 13.68
       },
-      "goat_score": 33.73
+      "goat_score": 34.22
     },
     {
       "user_id": "1088314152050929664",
@@ -2322,11 +2352,11 @@
       ],
       "avatar": "4f4090e5e9c3941414db40a871e3e909",
       "seasons": 3,
-      "wins": 21,
+      "wins": 22,
       "losses": 24,
       "ties": 0,
-      "pf": 5576.22,
-      "pa": 5731.44,
+      "pf": 5717.14,
+      "pa": 5868.36,
       "playoff_apps": 0,
       "championships": 0,
       "weekly_highs": [
@@ -2599,9 +2629,15 @@
           "league_id": "1378834732145455104",
           "score": 149.34,
           "season": "2026"
+        },
+        {
+          "week": 13,
+          "league_id": "1378834732145455104",
+          "score": 140.92,
+          "season": "2026"
         }
       ],
-      "win_streak": 1,
+      "win_streak": 2,
       "lose_streak": 0,
       "max_win_streak": 4,
       "max_lose_streak": 4,
@@ -2640,11 +2676,11 @@
           "playoff_meetings": 1
         },
         "887435530135252992": {
-          "w": 3,
+          "w": 4,
           "l": 2,
-          "pf": 662.8,
-          "pa": 688.72,
-          "meetings": 5,
+          "pf": 803.7199999999999,
+          "pa": 825.64,
+          "meetings": 6,
           "playoff_meetings": 1
         },
         "1032906633749307392": {
@@ -2705,14 +2741,14 @@
         }
       },
       "division": "",
-      "win_pct": 0.4667,
+      "win_pct": 0.4783,
       "goat_raw": {
-        "win": 16.3345,
+        "win": 16.7405,
         "title": 0,
         "playoff": 0.0,
-        "pf": 13.12
+        "pf": 13.31
       },
-      "goat_score": 29.45
+      "goat_score": 30.05
     },
     {
       "user_id": "1114330483623694336",
@@ -2724,10 +2760,10 @@
       "avatar": "15d7cf259bc30eab8f6120f45f652fb6",
       "seasons": 3,
       "wins": 27,
-      "losses": 18,
+      "losses": 19,
       "ties": 0,
-      "pf": 5877.52,
-      "pa": 5761.46,
+      "pf": 5969.7,
+      "pa": 5889.28,
       "playoff_apps": 0,
       "championships": 0,
       "weekly_highs": [
@@ -3000,10 +3036,16 @@
           "league_id": "1378834732145455104",
           "score": 148.14,
           "season": "2026"
+        },
+        {
+          "week": 13,
+          "league_id": "1378834732145455104",
+          "score": 92.18,
+          "season": "2026"
         }
       ],
       "win_streak": 0,
-      "lose_streak": 1,
+      "lose_streak": 2,
       "max_win_streak": 10,
       "max_lose_streak": 4,
       "season_records": [],
@@ -3018,10 +3060,10 @@
         },
         "1032906633749307392": {
           "w": 4,
-          "l": 1,
-          "pf": 700.24,
-          "pa": 619.22,
-          "meetings": 5,
+          "l": 2,
+          "pf": 792.4200000000001,
+          "pa": 747.04,
+          "meetings": 6,
           "playoff_meetings": 1
         },
         "1120105892286025728": {
@@ -3106,14 +3148,14 @@
         }
       },
       "division": "",
-      "win_pct": 0.6,
+      "win_pct": 0.587,
       "goat_raw": {
-        "win": 21.0,
+        "win": 20.544999999999998,
         "title": 0,
         "playoff": 0.0,
-        "pf": 14.13
+        "pf": 14.15
       },
-      "goat_score": 35.13
+      "goat_score": 34.7
     },
     {
       "user_id": "1116173850477277184",
@@ -3127,10 +3169,10 @@
       "avatar": "82aec8e811b839b8ec25d7b458afd57b",
       "seasons": 3,
       "wins": 17,
-      "losses": 27,
+      "losses": 28,
       "ties": 0,
-      "pf": 5275.1,
-      "pa": 5643.44,
+      "pf": 5361.1,
+      "pa": 5781.06,
       "playoff_apps": 0,
       "championships": 0,
       "weekly_highs": [
@@ -3397,10 +3439,16 @@
           "league_id": "1378834732145455104",
           "score": 110.5,
           "season": "2026"
+        },
+        {
+          "week": 13,
+          "league_id": "1378834732145455104",
+          "score": 86.0,
+          "season": "2026"
         }
       ],
       "win_streak": 0,
-      "lose_streak": 2,
+      "lose_streak": 3,
       "max_win_streak": 4,
       "max_lose_streak": 5,
       "season_records": [],
@@ -3463,10 +3511,10 @@
         },
         "1034350371830968320": {
           "w": 1,
-          "l": 3,
-          "pf": 483.48,
-          "pa": 481.06,
-          "meetings": 4,
+          "l": 4,
+          "pf": 569.48,
+          "pa": 618.6800000000001,
+          "meetings": 5,
           "playoff_meetings": 1
         },
         "1114330483623694336": {
@@ -3503,14 +3551,14 @@
         }
       },
       "division": "",
-      "win_pct": 0.3864,
+      "win_pct": 0.3778,
       "goat_raw": {
-        "win": 13.524000000000001,
+        "win": 13.223,
         "title": 0,
         "playoff": 0.0,
         "pf": 12.12
       },
-      "goat_score": 25.64
+      "goat_score": 25.34
     },
     {
       "user_id": "1116252821541830656",
@@ -3522,11 +3570,11 @@
       ],
       "avatar": "4f4090e5e9c3941414db40a871e3e909",
       "seasons": 3,
-      "wins": 25,
+      "wins": 26,
       "losses": 19,
       "ties": 0,
-      "pf": 5648.96,
-      "pa": 5545.06,
+      "pf": 5742.44,
+      "pa": 5623.66,
       "playoff_apps": 0,
       "championships": 0,
       "weekly_highs": [
@@ -3793,9 +3841,15 @@
           "league_id": "1378834732145455104",
           "score": 163.14,
           "season": "2026"
+        },
+        {
+          "week": 13,
+          "league_id": "1378834732145455104",
+          "score": 93.48,
+          "season": "2026"
         }
       ],
-      "win_streak": 1,
+      "win_streak": 2,
       "lose_streak": 0,
       "max_win_streak": 4,
       "max_lose_streak": 4,
@@ -3888,17 +3942,25 @@
           "pa": 349.44,
           "meetings": 3,
           "playoff_meetings": 0
+        },
+        "1128420934681079808": {
+          "w": 1,
+          "l": 0,
+          "pf": 93.48,
+          "pa": 78.6,
+          "meetings": 1,
+          "playoff_meetings": 0
         }
       },
       "division": "",
-      "win_pct": 0.5682,
+      "win_pct": 0.5778,
       "goat_raw": {
-        "win": 19.887,
+        "win": 20.223,
         "title": 0,
         "playoff": 0.0,
-        "pf": 13.37
+        "pf": 13.4
       },
-      "goat_score": 33.26
+      "goat_score": 33.62
     },
     {
       "user_id": "1119830811148156928",
@@ -3908,10 +3970,10 @@
       "avatar": "e7af4deab0289b4f5505646424895246",
       "seasons": 3,
       "wins": 15,
-      "losses": 29,
+      "losses": 30,
       "ties": 0,
-      "pf": 5021.74,
-      "pa": 5837.5,
+      "pf": 5135.26,
+      "pa": 5952.0,
       "playoff_apps": 0,
       "championships": 0,
       "weekly_highs": [
@@ -4178,10 +4240,16 @@
           "league_id": "1378834732145455104",
           "score": 129.96,
           "season": "2026"
+        },
+        {
+          "week": 13,
+          "league_id": "1378834732145455104",
+          "score": 113.52,
+          "season": "2026"
         }
       ],
-      "win_streak": 1,
-      "lose_streak": 0,
+      "win_streak": 0,
+      "lose_streak": 1,
       "max_win_streak": 4,
       "max_lose_streak": 6,
       "season_records": [],
@@ -4228,10 +4296,10 @@
         },
         "1120105892286025728": {
           "w": 2,
-          "l": 1,
-          "pf": 316.28,
-          "pa": 321.5,
-          "meetings": 3,
+          "l": 2,
+          "pf": 429.79999999999995,
+          "pa": 436.0,
+          "meetings": 4,
           "playoff_meetings": 1
         },
         "1032906633749307392": {
@@ -4284,14 +4352,14 @@
         }
       },
       "division": "",
-      "win_pct": 0.3409,
+      "win_pct": 0.3333,
       "goat_raw": {
-        "win": 11.9315,
+        "win": 11.6655,
         "title": 0,
         "playoff": 0.0,
-        "pf": 11.27
+        "pf": 11.37
       },
-      "goat_score": 23.2
+      "goat_score": 23.04
     },
     {
       "user_id": "1120105892286025728",
@@ -4302,11 +4370,11 @@
       ],
       "avatar": "72a019046bb92d0bc55ad24503094a03",
       "seasons": 3,
-      "wins": 22,
+      "wins": 23,
       "losses": 23,
       "ties": 0,
-      "pf": 5833.64,
-      "pa": 5452.7,
+      "pf": 5948.14,
+      "pa": 5566.22,
       "playoff_apps": 0,
       "championships": 1,
       "weekly_highs": [
@@ -4579,10 +4647,16 @@
           "league_id": "1378834732145455104",
           "score": 133.76,
           "season": "2026"
+        },
+        {
+          "week": 13,
+          "league_id": "1378834732145455104",
+          "score": 114.5,
+          "season": "2026"
         }
       ],
-      "win_streak": 0,
-      "lose_streak": 1,
+      "win_streak": 1,
+      "lose_streak": 0,
       "max_win_streak": 6,
       "max_lose_streak": 8,
       "season_records": [],
@@ -4628,11 +4702,11 @@
           "playoff_meetings": 1
         },
         "1119830811148156928": {
-          "w": 1,
+          "w": 2,
           "l": 2,
-          "pf": 321.5,
-          "pa": 316.28,
-          "meetings": 3,
+          "pf": 436.0,
+          "pa": 429.79999999999995,
+          "meetings": 4,
           "playoff_meetings": 1
         },
         "1116252821541830656": {
@@ -4685,14 +4759,14 @@
         }
       },
       "division": "",
-      "win_pct": 0.4889,
+      "win_pct": 0.5,
       "goat_raw": {
-        "win": 17.1115,
+        "win": 17.5,
         "title": 10,
         "playoff": 0.0,
-        "pf": 13.98
+        "pf": 14.08
       },
-      "goat_score": 41.09
+      "goat_score": 41.58
     },
     {
       "user_id": "1128420934681079808",
@@ -4704,10 +4778,10 @@
       "avatar": "b3338675f635c2c1f42b469621d38ec6",
       "seasons": 1,
       "wins": 6,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "pf": 1647.12,
-      "pa": 1605.22,
+      "pf": 1725.72,
+      "pa": 1698.7,
       "playoff_apps": 0,
       "championships": 0,
       "weekly_highs": [
@@ -4782,12 +4856,18 @@
           "league_id": "1378834732145455104",
           "score": 124.76,
           "season": "2026"
+        },
+        {
+          "week": 13,
+          "league_id": "1378834732145455104",
+          "score": 78.6,
+          "season": "2026"
         }
       ],
       "win_streak": 0,
-      "lose_streak": 2,
+      "lose_streak": 3,
       "max_win_streak": 2,
-      "max_lose_streak": 2,
+      "max_lose_streak": 3,
       "season_records": [],
       "h2h": {
         "887435530135252992": {
@@ -4861,17 +4941,25 @@
           "pa": 163.46,
           "meetings": 1,
           "playoff_meetings": 0
+        },
+        "1116252821541830656": {
+          "w": 0,
+          "l": 1,
+          "pf": 78.6,
+          "pa": 93.48,
+          "meetings": 1,
+          "playoff_meetings": 0
         }
       },
       "division": "",
-      "win_pct": 0.5,
+      "win_pct": 0.4615,
       "goat_raw": {
-        "win": 17.5,
+        "win": 16.1525,
         "title": 0,
         "playoff": 0.0,
         "pf": 0.0
       },
-      "goat_score": 17.5
+      "goat_score": 16.15
     }
   ],
   "rivalries": [
@@ -4928,6 +5016,32 @@
       "pf_b": 571.56
     },
     {
+      "manager_a": "887435530135252992",
+      "name_a": "Jarrin1225",
+      "manager_b": "1088314152050929664",
+      "name_b": "Delvineo",
+      "wins_a": 2,
+      "wins_b": 4,
+      "total_meetings": 6,
+      "playoff_meetings": 1,
+      "rivalry_score": 23.67,
+      "pf_a": 825.64,
+      "pf_b": 803.72
+    },
+    {
+      "manager_a": "1032906633749307392",
+      "name_a": "Prettygrlrck",
+      "manager_b": "1114330483623694336",
+      "name_b": "RedZoneGuru",
+      "wins_a": 2,
+      "wins_b": 4,
+      "total_meetings": 6,
+      "playoff_meetings": 1,
+      "rivalry_score": 23.67,
+      "pf_a": 747.04,
+      "pf_b": 792.42
+    },
+    {
       "manager_a": "201958586610356224",
       "name_a": "theFFChef",
       "manager_b": "1120105892286025728",
@@ -4965,19 +5079,6 @@
       "rivalry_score": 23.0,
       "pf_a": 554.98,
       "pf_b": 547.38
-    },
-    {
-      "manager_a": "887435530135252992",
-      "name_a": "Jarrin1225",
-      "manager_b": "1088314152050929664",
-      "name_b": "Delvineo",
-      "wins_a": 2,
-      "wins_b": 3,
-      "total_meetings": 5,
-      "playoff_meetings": 1,
-      "rivalry_score": 23.0,
-      "pf_a": 688.72,
-      "pf_b": 662.8
     },
     {
       "manager_a": "1018417144801357824",
@@ -5045,17 +5146,17 @@
       "pf_b": 605.26
     },
     {
-      "manager_a": "1032906633749307392",
-      "name_a": "Prettygrlrck",
-      "manager_b": "1114330483623694336",
-      "name_b": "RedZoneGuru",
-      "wins_a": 1,
-      "wins_b": 4,
-      "total_meetings": 5,
+      "manager_a": "1119830811148156928",
+      "name_a": "BangBang4949",
+      "manager_b": "1120105892286025728",
+      "name_b": "BROCKBAILBONDZ",
+      "wins_a": 2,
+      "wins_b": 2,
+      "total_meetings": 4,
       "playoff_meetings": 1,
-      "rivalry_score": 19.0,
-      "pf_a": 619.22,
-      "pf_b": 700.24
+      "rivalry_score": 23.0,
+      "pf_a": 429.8,
+      "pf_b": 436.0
     },
     {
       "manager_a": "1032906633749307392",
@@ -5099,6 +5200,19 @@
     {
       "manager_a": "1034350371830968320",
       "name_a": "scheeper",
+      "manager_b": "1116173850477277184",
+      "name_b": "LeftofCenter25",
+      "wins_a": 4,
+      "wins_b": 1,
+      "total_meetings": 5,
+      "playoff_meetings": 1,
+      "rivalry_score": 19.0,
+      "pf_a": 618.68,
+      "pf_b": 569.48
+    },
+    {
+      "manager_a": "1034350371830968320",
+      "name_a": "scheeper",
       "manager_b": "1088314152050929664",
       "name_b": "Delvineo",
       "wins_a": 4,
@@ -5128,12 +5242,12 @@
       "manager_b": "1034270560295006208",
       "name_b": "2headedblindsquirrel",
       "wins_a": 2,
-      "wins_b": 2,
-      "total_meetings": 4,
+      "wins_b": 3,
+      "total_meetings": 5,
       "playoff_meetings": 0,
       "rivalry_score": 18.0,
-      "pf_a": 513.3,
-      "pf_b": 514.8
+      "pf_a": 598.54,
+      "pf_b": 690.96
     },
     {
       "manager_a": "201958586610356224",
@@ -5240,19 +5354,6 @@
       "pf_b": 425.4
     },
     {
-      "manager_a": "1034350371830968320",
-      "name_a": "scheeper",
-      "manager_b": "1116173850477277184",
-      "name_b": "LeftofCenter25",
-      "wins_a": 3,
-      "wins_b": 1,
-      "total_meetings": 4,
-      "playoff_meetings": 1,
-      "rivalry_score": 18.0,
-      "pf_a": 481.06,
-      "pf_b": 483.48
-    },
-    {
       "manager_a": "1088314152050929664",
       "name_a": "Delvineo",
       "manager_b": "1119830811148156928",
@@ -5303,19 +5404,6 @@
       "rivalry_score": 17.67,
       "pf_a": 299.62,
       "pf_b": 367.82
-    },
-    {
-      "manager_a": "1119830811148156928",
-      "name_a": "BangBang4949",
-      "manager_b": "1120105892286025728",
-      "name_b": "BROCKBAILBONDZ",
-      "wins_a": 2,
-      "wins_b": 1,
-      "total_meetings": 3,
-      "playoff_meetings": 1,
-      "rivalry_score": 17.67,
-      "pf_a": 316.28,
-      "pf_b": 321.5
     },
     {
       "manager_a": "887435530135252992",
@@ -5773,5 +5861,5 @@
       "pf_b": 272.38
     }
   ],
-  "generated_at": "2026-12-03T16:25:45.265163+00:00"
+  "generated_at": "2026-12-08T23:56:32.473437+00:00"
 }
