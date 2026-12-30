@@ -59,12 +59,12 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 250,
-      "waiver_position": 12,
+      "waiver_position": 11,
       "wins": 11
     },
     "starters": [
       "6770",
-      "12507",
+      "11435",
       "11655",
       "12519",
       "9997",
@@ -277,6 +277,7 @@
     "players": [
       "11562",
       "11620",
+      "11783",
       "12474",
       "12492",
       "12495",
@@ -287,7 +288,6 @@
       "8138",
       "8146",
       "8151",
-      "9229",
       "9758",
       "CIN",
       "DEN"
@@ -306,7 +306,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 249,
-      "waiver_position": 11,
+      "waiver_position": 12,
       "wins": 9
     },
     "starters": [
